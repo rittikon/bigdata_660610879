@@ -1,6 +1,6 @@
 
-**Student Name:** Kittakan Phungsuriya
-**Student ID:** 660610859
+**Student Name:** Rittikon Kitika
+**Student ID:** 660610879
 **Date:** 30 Mar 2026
 
 ---
